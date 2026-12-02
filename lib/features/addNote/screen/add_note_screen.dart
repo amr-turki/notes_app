@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:notes/views/widgets/add_note_button.dart';
-import 'package:notes/views/widgets/color_pickers_widget.dart';
-import 'package:notes/views/widgets/custom_text_field_widget.dart';
+import 'package:notes/features/addNote/widgets/add_note_button.dart';
+import 'package:notes/core/widgets/color_pickers_widget.dart';
+import 'package:notes/core/widgets/custom_text_field_widget.dart';
 
 class AddNote extends StatefulWidget {
   const AddNote({super.key});

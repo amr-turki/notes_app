@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:notes/cubits/notes_cubit.dart';
-import 'package:notes/cubits/notes_state.dart';
-import 'package:notes/views/widgets/no_notes_found_widget.dart';
-import 'package:notes/views/widgets/notes_feed_widget.dart';
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
+import 'package:notes/features/notesList/cubit/notes_state.dart';
+import 'package:notes/features/notesList/widgets/no_notes_found_widget.dart';
+import 'package:notes/features/notesList/widgets/notes_feed_widget.dart';
 
 class NotesListBuilder extends StatelessWidget {
   const NotesListBuilder({super.key, required this.changeTheme});

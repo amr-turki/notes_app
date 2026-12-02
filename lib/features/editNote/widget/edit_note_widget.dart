@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:notes/cubits/edit_note_cubit.dart';
-import 'package:notes/cubits/notes_cubit.dart';
-import 'package:notes/helper/app_assests.dart';
+import 'package:notes/features/editNote/cubit/edit_note_cubit.dart';
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
+import 'package:notes/core/constants/app_assests.dart';
 import 'package:notes/models/notes.dart';
 
 class EditNoteWidget extends StatelessWidget {

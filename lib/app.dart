@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:notes/cubits/add_note_cubit.dart';
-import 'package:notes/cubits/edit_note_cubit.dart' show EditNoteCubit;
-import 'package:notes/cubits/notes_cubit.dart';
-import 'package:notes/views/splash_screen.dart';
+import 'package:notes/features/addNote/cubit/add_note_cubit.dart';
+import 'package:notes/features/editNote/cubit/edit_note_cubit.dart'
+    show EditNoteCubit;
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
+import 'package:notes/features/splash/screen/splash_screen.dart';
 
 class NotesApplication extends StatefulWidget {
   const NotesApplication({super.key});
