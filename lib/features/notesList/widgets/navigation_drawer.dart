@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:notes/helper/app_assests.dart';
-import 'package:notes/views/about_us_screen.dart';
+import 'package:notes/core/constants/app_assests.dart';
+import 'package:notes/features/about_us/screen/about_us_screen.dart';
 
-import 'package:notes/views/settings.dart';
+import 'package:notes/features/settings/screen/settings.dart';
 
 class Navigation extends StatelessWidget {
   const Navigation({super.key, required this.changeTheme});

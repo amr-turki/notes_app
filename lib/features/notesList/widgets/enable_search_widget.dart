@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:notes/cubits/notes_cubit.dart';
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
 
 class EnableSearchWidget extends StatelessWidget {
   const EnableSearchWidget({super.key});

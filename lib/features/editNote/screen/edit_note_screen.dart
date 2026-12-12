@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:notes/models/notes.dart';
-import 'package:notes/views/widgets/color_pickers_widget.dart';
-import 'package:notes/views/widgets/custom_text_field_widget.dart';
-import 'package:notes/views/widgets/edit_note_widget.dart';
+import 'package:notes/core/widgets/color_pickers_widget.dart';
+import 'package:notes/core/widgets/custom_text_field_widget.dart';
+import 'package:notes/features/editNote/widget/edit_note_widget.dart';
 
 class EditNote extends StatefulWidget {
   const EditNote({

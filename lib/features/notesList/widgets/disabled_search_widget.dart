@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:notes/cubits/notes_cubit.dart';
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
 
-class DisableSearchWidget extends StatelessWidget {
-  const DisableSearchWidget({super.key});
+class DisabledSearchWidget extends StatelessWidget {
+  const DisabledSearchWidget({super.key});
 
   @override
   Widget build(BuildContext context) {

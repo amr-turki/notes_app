@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:notes/cubits/notes_cubit.dart';
-import 'package:notes/cubits/notes_state.dart';
-import 'package:notes/helper/app_assests.dart';
-import 'package:notes/views/add_note_screen.dart';
-import 'package:notes/views/navigation_drawer.dart';
-import 'package:notes/views/widgets/disable_search_widget.dart';
-import 'package:notes/views/widgets/enable_search_widget.dart';
-import 'package:notes/views/widgets/left_drawer_widget.dart';
-import 'package:notes/views/widgets/notes_list_builder.dart';
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
+import 'package:notes/features/notesList/cubit/notes_state.dart';
+import 'package:notes/core/constants/app_assests.dart';
+import 'package:notes/features/addNote/screen/add_note_screen.dart';
+import 'package:notes/features/notesList/widgets/navigation_drawer.dart';
+import 'package:notes/features/notesList/widgets/disabled_search_widget.dart';
+import 'package:notes/features/notesList/widgets/enable_search_widget.dart';
+import 'package:notes/features/notesList/widgets/left_drawer_widget.dart';
+import 'package:notes/features/notesList/widgets/notes_list_builder.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key, required this.changeTheme});
@@ -38,7 +38,7 @@ class HomeScreen extends StatelessWidget {
 
               NotesCubit.instance.isLoading
                   ? EnableSearchWidget()
-                  : DisableSearchWidget(),
+                  : DisabledSearchWidget(),
 
               const SizedBox(height: 30),
               Expanded(child: NotesListBuilder(changeTheme: changeTheme)),

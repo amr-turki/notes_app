@@ -1,6 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:notes/helper/Hive_box_const.dart';
-import 'package:notes/helper/hive_error_mapper.dart';
+import 'package:notes/core/constants/Hive_box_const.dart';
+import 'package:notes/core/errors/hive_error_mapper.dart';
 import 'package:notes/models/notes.dart';
 import 'notes_state.dart';
 

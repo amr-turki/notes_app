@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:notes/helper/app_assests.dart';
-import 'package:notes/views/home_screen.dart';
+import 'package:notes/core/constants/app_assests.dart';
+import 'package:notes/features/notesList/screen/home_screen.dart';
 
 class SplahScreen extends StatefulWidget {
   const SplahScreen({super.key, required this.changeTheme});

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_slidable/flutter_slidable.dart';
-import 'package:notes/cubits/notes_cubit.dart';
+import 'package:notes/features/notesList/cubit/notes_cubit.dart';
 import 'package:notes/models/notes.dart';
-import 'package:notes/views/edit_note_screen.dart';
-import 'package:notes/views/widgets/note_item_widget.dart';
+import 'package:notes/features/editNote/screen/edit_note_screen.dart';
+import 'package:notes/features/notesList/widgets/note_item_widget.dart';
 
 class NotesFeedWidget extends StatelessWidget {
   const NotesFeedWidget({
